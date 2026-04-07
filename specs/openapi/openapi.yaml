@@ -3,7 +3,7 @@ info:
   title: cling-was API
   version: 0.1.0-draft
 servers:
-  - url: http://localhost:8080
+  - url: http://localhost:3000
 paths: {}
 components:
   schemas: {}

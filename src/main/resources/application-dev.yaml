@@ -1,0 +1,15 @@
+spring:
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/cling_dev}
+    username: ${SPRING_DATASOURCE_USERNAME:cling}
+    password: ${SPRING_DATASOURCE_PASSWORD:cling}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: none
+  flyway:
+    enabled: true
+
+server:
+  port: ${SERVER_PORT:3000}
+
